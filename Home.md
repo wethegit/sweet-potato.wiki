@@ -39,8 +39,8 @@ Current publicly available templates are:
 
   Ideal for landing pages, anything that won't require complex layouts.
 
-We currently have internal (private) templates for use with the sweet potato at https://github.com/wethegit/bootstrap.
+```
+$> npx @wethegit/sweet-potato-peeler my-website --template default
+```
 
-```
-$> npx @wethegit/sweet-potato-peeler my-website --template https://github.com/wethegit/bootstrap/tree/main
-```
+N.B. We currently have internal (private) templates for use with the sweet potato at https://github.com/wethegit/bootstrap.
