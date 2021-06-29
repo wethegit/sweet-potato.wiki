@@ -23,7 +23,11 @@ $> npm run start
 
 This will give you all of the elements that you might need out of the box.
 
-## Templates
+## Template flag
+
+```
+--template
+```
 
 If you would prefer to start from a specific template, you can use one of the tree templates available at in the [bootstrap repo](https://github.com/wethegit/bootstrap/).
 
