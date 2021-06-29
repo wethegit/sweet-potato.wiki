@@ -32,10 +32,13 @@ This will give you all of the elements that you might need out of the box.
 If you would prefer to start from a specific template, you can use one of the tree templates available at in the [bootstrap repo](https://github.com/wethegit/bootstrap/).
 
 Current available templates are:
-- default
-- nintendo
-- pokemon
+- https://github.com/wethegit/bootstrap/tree/main
+  A basic setup without client-specific opinions. All source files are placed in `/src`
+- https://github.com/wethegit/bootstrap/tree/nintendo
+  A basic setup with Nintendo specific opinions and helpers. All source files are placed in `/src`
+- https://github.com/wethegit/bootstrap/tree/pokemon
+  A basic setup without TPCi specific opinions. All source files are placed in `/src`
 
 ```
-$> npx @wethegit/sweet-potato-peeler my-website --template default
+$> npx @wethegit/sweet-potato-peeler my-website --template https://github.com/wethegit/bootstrap/tree/main
 ```
