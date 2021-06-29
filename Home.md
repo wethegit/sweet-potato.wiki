@@ -29,5 +29,5 @@ Current available templates are:
 - pokemon
 
 ```
-$> npx @wethegit/sweet-potato-peeler my-website --demplate default
+$> npx @wethegit/sweet-potato-peeler my-website --template default
 ```
