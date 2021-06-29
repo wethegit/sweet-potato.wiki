@@ -33,8 +33,10 @@ If you would prefer to start from a specific template, you can use one of the tr
 
 Current publicly available templates are:
 - default
+
   Perfect for projects with multiple localizations and complex page compositions.
 - minimal
+
   Ideal for landing pages, anything that won't require complex layouts.
 
 We currently have internal (private) templates for use with the sweet potato at https://github.com/wethegit/bootstrap.
