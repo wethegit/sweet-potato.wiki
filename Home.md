@@ -42,5 +42,3 @@ Current publicly available templates are:
 ```
 $> npx @wethegit/sweet-potato-peeler my-website --template default
 ```
-
-N.B. We currently have internal (private) templates for use with the sweet potato at https://github.com/wethegit/bootstrap.
