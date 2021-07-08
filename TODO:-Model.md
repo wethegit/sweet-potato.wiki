@@ -1,1 +1,0 @@
-TODO: Write about the model/ folder
